@@ -25,9 +25,13 @@ ENTRY = (
 
 
 def main() -> None:
+    text = ENTRY
+    # Gate: entry must be 1-1000 non-blank UTF-8 characters (RULES.txt).
+    if not (1 <= len(text) <= 1000) or not text.strip():
+        raise SystemExit("entry must be 1-1000 non-blank UTF-8 characters")
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(ENTRY)
+        f.write(text)
 
 
 if __name__ == "__main__":
