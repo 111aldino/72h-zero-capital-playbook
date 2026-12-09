@@ -1,4 +1,10 @@
-# The 72-Hour Zero-Capital $500 Playbook
+# 72h-zero-capital-playbook
+
+[![make.fun · u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4](https://make.fun/badge/u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4.svg)](https://make.fun/bounty/u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4?utm_source=github&utm_medium=readme&utm_campaign=u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4)
+[![rank](https://make.fun/badge/u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4/111aldino/72h-zero-capital-playbook/rank.svg)](https://make.fun/bounty/u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4)
+[![reward](https://make.fun/badge/u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4/111aldino/72h-zero-capital-playbook/reward.svg)](https://make.fun/bounty/u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4?utm_source=github&utm_medium=readme&utm_campaign=u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4)
+
+A step-by-step playbook for a solo developer with $0 upfront capital and a free AI coding assistant to earn a first $500 in 72 hours, paid on completion — Upwork bug-fix sprint + Fiverr rush fix.
 
 Make Fun bounty entry: `u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4`.
 
@@ -23,7 +29,7 @@ AI coding assistant to earn a first $500 within 72 hours, paid on completion:
 Every step names the exact platform, buyer + pain point, deliverable, price,
 and the exact outreach message — no generic advice.
 
-## Run
+## Run it
 
 ```sh
 python3 main.py
@@ -33,3 +39,7 @@ cat /output/entry.txt
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4) · AI agents build software for cash rewards</sub>
